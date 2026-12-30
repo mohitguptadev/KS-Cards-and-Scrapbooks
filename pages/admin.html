@@ -1,73 +1,44 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Admin Login | KS Cards & Scrapbooks</title>
-
-    <link rel="stylesheet" href="../css/style.css">
-</head>
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Login | KS Cards &amp; Scrapbooks</title>
+<link href="../css/style.css" rel="stylesheet"/>
+<link href="/css/studio.css" rel="stylesheet"/><link href="/images/logo.jpg" rel="icon"/></head>
 <body>
 <section class="admin-login">
-
-    <div class="admin-login-box">
-
-        <div class="admin-login-logo">
-            <img src="../images/logo.jpg" alt="KS Cards & Scrapbooks">
-        </div>
-
-        <span class="admin-label">PRIVATE ACCESS</span>
-
-        <h1>Admin Login</h1>
-
-        <p class="admin-subtitle">
+<div class="admin-login-box">
+<div class="admin-login-logo">
+<img alt="KS Cards &amp; Scrapbooks" src="../images/logo.jpg"/>
+</div>
+<span class="admin-label">PRIVATE ACCESS</span>
+<h1>Admin Login</h1>
+<p class="admin-subtitle">
             Manage your products and collections
             from your dashboard.
         </p>
-
-        <form id="loginForm">
-
-            <div class="admin-input-group">
-                <label for="adminEmail">Email Address</label>
-
-                <input
-                    type="email"
-                    id="adminEmail"
-                    placeholder="Enter your email"
-                    required
-                >
-            </div>
-
-            <div class="admin-input-group">
-                <label for="adminPassword">Password</label>
-
-                <input
-                    type="password"
-                    id="adminPassword"
-                    placeholder="Enter your password"
-                    required
-                >
-            </div>
-
-            <button type="submit" class="admin-login-btn">
+<form id="loginForm">
+<div class="admin-input-group">
+<label for="adminEmail">Email Address</label>
+<input id="adminEmail" placeholder="Enter your email" required="" type="email"/>
+</div>
+<div class="admin-input-group">
+<label for="adminPassword">Password</label>
+<input id="adminPassword" placeholder="Enter your password" required="" type="password"/>
+</div>
+<button class="admin-login-btn" type="submit">
                 Login to Dashboard
             </button>
-
-            <p id="loginMessage"></p>
-
-        </form>
-
-        <a href="../index.html" class="admin-back-home">
+<p id="loginMessage"></p>
+</form>
+<a class="admin-back-home" href="../index.html">
             ← Back to Website
         </a>
-
-    </div>
-
+</div>
 </section>
-
-    <script type="module" src="../js/admin-login.js"></script>
+<script src="../js/admin-login.js" type="module"></script>
 <script src="../js/script.js"></script>
 </body>
 </html>

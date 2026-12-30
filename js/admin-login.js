@@ -1,4 +1,3 @@
-console.log("ADMIN LOGIN JS LOADED");
 import { app } from "./firebase-config.js";
 
 import {
@@ -29,7 +28,6 @@ loginForm.addEventListener("submit", async (e) => {
                 password
             );
 
-        console.log("LOGIN SUCCESS:", userCredential.user.email);
 
         loginMessage.textContent = "Login successful!";
 

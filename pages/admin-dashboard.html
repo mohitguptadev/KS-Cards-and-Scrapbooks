@@ -1,196 +1,114 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Admin Dashboard | KS Cards & Scrapbooks</title>
-
-    <link rel="stylesheet" href="../css/style.css">
-</head>
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard | KS Cards &amp; Scrapbooks</title>
+<link href="../css/style.css" rel="stylesheet"/>
+<link href="/css/studio.css" rel="stylesheet"/><link href="/images/logo.jpg" rel="icon"/></head>
 <body>
-
-    <!-- Navbar -->
-    <nav class="navbar">
-
-        <a href="../index.html" class="logo">
-            <img src="../images/logo.jpg" alt="KS Cards & Scrapbooks">
-        </a>
-
-        <div class="admin-nav">
-            <span>Admin Panel</span>
-            <button id="logoutBtn">Logout</button>
-        </div>
-
-    </nav>
-
-
-    <!-- Dashboard -->
-    <section class="admin-dashboard">
-<div class="admin-stats">
-
-    <div class="admin-stat-card">
-        <span>Total Products</span>
-        <strong id="totalProducts">0</strong>
-    </div>
-
-    <div class="admin-stat-card">
-        <span>Available</span>
-        <strong id="availableProducts">0</strong>
-    </div>
-
-    <div class="admin-stat-card">
-        <span>Coming Soon</span>
-        <strong id="comingSoonProducts">0</strong>
-    </div>
-
+<!-- Navbar -->
+<nav class="navbar">
+<a class="logo" href="../index.html">
+<img alt="KS Cards &amp; Scrapbooks" src="../images/logo.jpg"/>
+</a>
+<div class="admin-nav">
+<span>Admin Panel</span>
+<button id="logoutBtn">Logout</button>
 </div>
-        <div class="admin-dashboard-header">
-            <div>
-                <span>MANAGEMENT</span>
-                <h1>Product Dashboard</h1>
-                <p>Manage your KS Cards & Scrapbooks products.</p>
-            </div>
-
-            <button class="add-product-btn" id="showAddProduct">
+</nav>
+<!-- Dashboard -->
+<p class="countKS" id="authStatus" role="status">Checking access…</p><section class="admin-dashboard" hidden="">
+<div class="admin-stats">
+<div class="admin-stat-card">
+<span>Total Products</span>
+<strong id="totalProducts">0</strong>
+</div>
+<div class="admin-stat-card">
+<span>Available</span>
+<strong id="availableProducts">0</strong>
+</div>
+<div class="admin-stat-card">
+<span>Coming Soon</span>
+<strong id="comingSoonProducts">0</strong>
+</div>
+</div>
+<div class="admin-dashboard-header">
+<div>
+<span>MANAGEMENT</span>
+<h1>Product Dashboard</h1>
+<p>Manage your KS Cards &amp; Scrapbooks products.</p>
+</div>
+<button class="add-product-btn" id="showAddProduct">
                 + Add Product
             </button>
-        </div>
-
-
-        <!-- Add Product Form -->
-        <div class="admin-form-card" id="productFormCard">
-
-            <h2 id="formTitle">Add New Product</h2>
-
-            <form id="productForm">
-
-                <input type="hidden" id="editProductId">
-
-                <div class="admin-form-grid">
-
-                    <div>
-                        <label>Product Name</label>
-                        <input
-                            type="text"
-                            id="productName"
-                            placeholder="e.g. Name Keychain"
-                            required
-                        >
-                    </div>
-
-                    <div>
-                        <label>Category</label>
-                        <input
-                            type="text"
-                            id="productCategory"
-                            placeholder="e.g. Resin Art"
-                            required
-                        >
-                    </div>
-
-                    <div>
-                        <label>Subcategory</label>
-                        <input
-                            type="text"
-                            id="productSubcategory"
-                            placeholder="e.g. Keychains"
-                            required
-                        >
-                    </div>
-
-                    <div>
-                        <label>Image Path</label>
-                        <input
-                            type="text"
-                            id="productImage"
-                            placeholder="images/resin-keychains/name.jpg"
-                            required
-                        >
-                    </div>
-
-                    <div>
-                        <label>Product Page</label>
-                        <input
-                            type="text"
-                            id="productPage"
-                            placeholder="pages/resin/keychains.html"
-                            required
-                        >
-                    </div>
-
-                    <div>
-                        <label>Availability</label>
-
-                        <select id="productAvailable">
-                            <option value="true">Available</option>
-                            <option value="false">Coming Soon</option>
-                        </select>
-                    </div>
-<div>
-    <label>Price</label>
-    <input
-        type="number"
-        id="productPrice"
-        placeholder="e.g. 499"
-        min="0"
-    >
 </div>
-                </div>
-
-                <div>
-                    <label>Description</label>
-
-                    <textarea
-                        id="productDescription"
-                        placeholder="Write product description..."
-                        required
-                    ></textarea>
-                </div>
-
-                <div class="admin-form-buttons">
-
-                    <button type="submit" class="save-product-btn">
+<!-- Add Product Form -->
+<div class="admin-form-card" id="productFormCard">
+<h2 id="formTitle">Add New Product</h2>
+<form id="productForm">
+<input id="editProductId" type="hidden"/>
+<div class="admin-form-grid">
+<div>
+<label for="productName">Product Name</label>
+<input id="productName" placeholder="e.g. Name Keychain" required="" type="text"/>
+</div>
+<div>
+<label for="productCategory">Category</label>
+<input id="productCategory" placeholder="e.g. Resin Art" required="" type="text"/>
+</div>
+<div>
+<label for="productSubcategory">Subcategory</label>
+<input id="productSubcategory" placeholder="e.g. Keychains" required="" type="text"/>
+</div>
+<div>
+<label for="productImage">Image Path</label>
+<input id="productImage" list="ksImages" placeholder="images/resin-keychains/name.jpg" required="" type="text"/><datalist id="ksImages"><option value="images/jewellery/ring.jpg"></option><option value="images/jewellery/pendent.jpg"></option><option value="images/jewellery/earring.jpg"></option><option value="images/resin-bookmarks/photo.jpg"></option><option value="images/resin-bookmarks/name.jpg"></option><option value="images/resin-bookmarks/quote.jpg"></option><option value="images/resin-bookmarks/floral.jpg"></option><option value="images/resin-keychains/photo.jpg"></option><option value="images/resin-keychains/name.jpg"></option><option value="images/resin-keychains/initial.jpg"></option><option value="images/resin-keychains/floral.jpg"></option><option value="images/resin/bookmarks.jpg"></option><option value="images/resin/photo-frames.jpg"></option><option value="images/resin/coaster.jpg"></option><option value="images/resin/resin.jpg"></option><option value="images/resin/trays.jpg"></option><option value="images/resin/keychains.jpg"></option><option value="images/resin/jwellery.jpg"></option></datalist><img alt="Product preview" hidden="" id="ksPreview"/>
+</div>
+<div>
+<label for="productPage">Product Page</label>
+<input id="productPage" placeholder="Optional collection link" type="text"/>
+</div>
+<div>
+<label for="productAvailable">Availability</label>
+<select id="productAvailable">
+<option value="true">Available</option>
+<option value="false">Coming Soon</option>
+</select>
+</div>
+<div>
+<label for="productPrice">Price</label>
+<input id="productPrice" min="0" placeholder="e.g. 499" type="number"/>
+</div>
+</div>
+<div>
+<label for="productDescription">Description</label>
+<textarea id="productDescription" placeholder="Write product description..." required=""></textarea>
+</div>
+<div class="admin-form-buttons">
+<button class="save-product-btn" type="submit">
                         Save Product
                     </button>
-
-                    <button
-                        type="button"
-                        class="cancel-product-btn"
-                        id="cancelProduct">
+<button class="cancel-product-btn" id="cancelProduct" type="button">
                         Cancel
                     </button>
-
-                </div>
-
-                <p id="formMessage"></p>
-
-            </form>
-
-        </div>
-
-
-        <!-- Products -->
-        <div class="admin-products-section">
-
-            <div class="admin-section-heading">
-                <h2>All Products</h2>
-                <span id="productCount">0 Products</span>
-            </div>
-
-            <div class="admin-product-list" id="adminProductList">
-
-                <p>Loading products...</p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <script type="module" src="../js/admin-dashboard.js"></script>
+</div>
+<p id="formMessage"></p>
+</form>
+</div>
+<!-- Products -->
+<div class="admin-products-section">
+<div class="admin-section-heading">
+<h2>All Products</h2>
+<span id="productCount">0 Products</span>
+</div><div class="ktools"><input aria-label="Search products" id="ksSearch" placeholder="Search gifts, designs or colours…" type="search"/><select aria-label="Category" id="ksCat"><option value="">All categories</option></select><select aria-label="Availability" id="ksStock"><option value="">Any availability</option><option value="yes">Available</option><option value="no">Coming soon</option></select><select aria-label="Sort by" id="ksSort"><option value="">Featured</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option><option value="az">Name: A–Z</option></select><button id="ksClear" type="button">Reset</button></div><div class="countKS" id="matches" role="status"></div>
+<div class="admin-product-list" id="adminProductList">
+<p>Loading products...</p>
+</div>
+</div>
+</section>
+<script src="../js/admin-dashboard.js" type="module"></script>
 <script src="../js/script.js"></script>
 </body>
 </html>
